@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0068·A053E2E7 · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # ScrollVerse New Dominion
+
+> **House Tracker Mark — HT·CODE·0068·A053E2E7**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 
 First-party New Dominion narrative and visual artifacts. This README is the navigation hub for **this repository**, not an inventory of the account’s repositories or the account profile’s master codex.
 
